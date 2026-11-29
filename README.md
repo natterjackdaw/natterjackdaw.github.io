@@ -2,5 +2,4 @@
 
 Aims:
 * Create a page about me and/or my projects.
-* Develop my web dev skills.
-* Learn about GitHub Actions and deploying a website.
+* Apply what I have learnt from The Odin Project and other web development courses.
